@@ -1,0 +1,420 @@
+
+.container{
+    padding:0px;
+    margin:0px;
+    top:0px;
+    height:75px;
+    width:100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    position: fixed;
+img{
+    height:70px;
+    margin-top: 5px;
+    margin-left: 35px;;
+    width:135.18px;  
+}
+.heads{
+    display:flex;
+    gap:7px;
+    margin-left:0px;
+    align-items:left;   
+}
+sup{
+    color:rgb(255, 89, 0);
+    font-size: x-small;
+}
+h5{
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 100px;   
+    margin-left:30px; 
+    color: rgb(63, 63, 63);
+}
+h5:hover{
+    border-bottom: 3px solid rgb(228, 66, 120);
+}
+}
+
+.search_container{
+    height:35px;
+    width:500px;
+    margin-top: 25px;;
+    background-color: #f5f5f6;
+    border-radius:3px;
+    right:30px;
+    display: flex;
+    margin-left: 20px;
+img{
+    height:23px;
+    width:23px;
+    margin-left:10px;
+    filter: brightness(0.5);
+}
+input{
+    border:none;
+    outline:none;
+    background-color:#f5f5f6;
+    font-size:16px;
+    margin-top: 7px;
+    width:435px;
+    margin-left:15px;
+}
+}
+.side_bag{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    gap:25px;
+img{
+    height: 22px;
+    width:22px;
+    margin:0;
+    filter: brightness(0.0);
+}
+#profile{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-size:12px;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-weight:bold;
+}
+#fav{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-size:12px;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-seriff;
+    font-weight:bold;
+}
+#bag{
+     display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-size:12px;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-weight:bold;
+    color:black;
+}
+}
+#sidebar{  
+    Display:flex;
+    height:45px;
+    width:260px;
+    background-color: rgb(87, 86, 86);
+    font-size: 19px;
+    font-weight: 200px;
+    margin-top: 5px;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-weight: bolder;
+    color:white;
+    padding-left: 15px;
+    position:fixed;
+    transform:   rotate(-90deg) translatey(-100%);
+    transform-origin: top right;
+    margin-right: 0px;
+    align-items: center;
+    right:0px; 
+    top:280px;
+img{
+    height: 65px;
+    width: 65px;
+    
+    filter: brightness(10);
+}
+}
+.addpage{
+img{
+    width:100%;
+    height:400px;
+}
+}
+
+.addpage2{
+    display: flex;
+    flex-direction: row;
+img{
+    width:50%;
+    height:170px;
+}
+}
+main{
+ 
+h5{
+    font-size: 30px;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-weight:bold;
+    color: rgb(87,86,86);
+    margin-left:20px;
+}
+#category{
+     /* height: 100vh;          */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    
+.images{
+    display: flex;
+    flex-wrap: wrap;
+    height: 1050px;
+    width: 90%;
+    background-color: white;
+    justify-content: space-around;
+    row-gap: 20px;
+    }
+img{
+    height: 330px;
+    width: 240px;
+}
+}
+}
+#contact{
+     /* height: 100vh;  */       
+    display: flex; 
+    justify-content: center;
+   
+    /* align-items: center; */
+}   
+.end{
+    display: flex;   
+    background-color: rgb(255, 255, 255);
+    align-items: flex-start;
+    width: 70%;
+    padding: 40px;
+    justify-content:flex-start;
+    column-gap: 105px;
+}
+#onlineshopping{
+    display:flex;
+    flex-direction:column;
+    /* align-items:center; */  
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    /* font-weight:100px; */
+    gap: 3px;
+    font-size: large;
+div{
+    font-size: medium;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif ;
+    color:grey
+}
+}
+#customer{
+    display:flex;
+    flex-direction:column;
+    /* align-items:center; */  
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    /* font-weight:100px; */
+    gap: 3px;
+    font-size: large;
+div{
+    font-size: medium;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif ;
+    color:grey
+}
+}  
+
+#app{
+    display:flex;
+    flex-direction:column;
+    /* align-items:center; */  
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    /* font-weight:100px; */
+    gap: 3px;
+    font-size: large;
+img{
+    height:50px;
+    width:120px;
+    border-radius: 10px;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    gap: 3px;;
+img{
+    height: 28px;
+    width:28px;
+}
+}
+}
+#returns{
+img{
+    height: 100px;
+    width:250px;
+}
+}
+footer{
+    display: flex;
+    justify-content: center;
+     font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.bottom{
+    width:70%;
+    margin:auto;
+    background-color:white;
+p{
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    font-size: medium;
+    font-weight: lighter;
+    color:grey
+}
+}
+
+.popular{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.popular h6{
+    white-space:nowrap;
+    font-family:Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    
+}
+
+.popular hr{
+    width:100%;
+    border:none;
+    border-top:1px solid rgb(200,200,200);
+}
+span{
+    color: rgb(44, 77, 245);
+    font-weight: bold;
+}
+.edge{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:medium;
+}
+
+.edge div{
+    color:grey;
+}
+
+.edge a{
+    text-decoration:none;
+    color:grey;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.items-container
+{
+    width:80%;
+    margin-left: 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+.item-container{
+    width: 250px;
+    margin: 10px;
+}
+.item-image
+{
+    width:230px;
+    height: 300px;
+}
+.rating
+{
+    font-size: 12px;
+    font-weight: 700;
+}
+.company-name
+{
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color:#282c3f;
+    margin-bottom:6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.item-name
+{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    color:#535766;
+    margin-bottom:0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: block;
+
+}
+.price
+{
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    white-space: nowrap;
+}
+.current-price
+{
+   font-size:14px;
+    font-weight: 700;
+    color: #282c3f;
+
+}
+.original-price
+{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.discount
+{
+    color: #fd913c;
+    font-size: 15px;
+}
+.btn-add-bag{
+    margin-top: 10px;
+    width: 200px;
+    height: 35px;
+    border: none;
+    border-radius: 10px;
+    background-color: deeppink;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.bag-item-count
+{
+    background-color: #ff2200;
+white-space: nowrap;
+text-align: center;
+line-height: 18px;
+padding: 0 6px;
+height: 18px;
+position: relative;
+border-radius: 50%;
+font-size: 12px;
+color: #fff;
+left: 13px;
+top: -44px;
+font-weight: 700;
+cursor: pointer;
+}
+a {
+    text-decoration: none;
+}
+body{
+        font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
